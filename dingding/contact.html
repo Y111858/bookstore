@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>客户服务 - 叮叮书店</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+    <meta name="keywords" content="网上书店，计算机，前端技术">
+    <meta name="description" content="叮叮书店是销售信息技术及相关图书的垂直网站">
+    <meta name="robots" content="index,follow">
+</head>
+<body>
+    <div id="sticky">
+        <div class="full-width" id="top">
+            <header id="page-top" class="center">
+                <div id="logo">
+                    <a href="index.html"><img src="images/logo.png" alt="叮叮书店"></a>
+                </div>
+                <div id="search">
+                    <form action="index.html" method="get">
+                        <input type="search" placeholder="站内搜索"><input type="submit" value="搜索">
+                    </form>
+                </div>
+                <div id="cart">
+                    <ul>
+                        <li id="cart-position">
+                            <a href="cart.html" class="cart-head"><i class="fa fa-shopping-cart icon-cart" aria-hidden="true"></i><sup>2</sup></a>
+                            <ul id="dropdown-cart">
+                                <li>
+                                    <div class="cart-thumb">
+                                        <a href="details.html"><img src="images/recommend3.jpg" alt=""></a>
+                                    </div>
+                                    <div class="cart-tittle">
+                                        <a href="details.html">Spring Boot开发实战</a>
+                                        <br><span>29.90 × 1</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="cart-thumb">
+                                        <a href="details.html"><img src="images/new2.jpg" alt=""></a>
+                                    </div>
+                                    <div class="cart-tittle">
+                                        <a href="details.html">Kubernetes权威指南</a>
+                                        <br><span>84.60 × 1</span>
+                                    </div>
+                                </li>
+                                <li id="btn-cart">
+                                    <a href="cart.html">去购物车</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </header>
+        </div>
+        <nav class="center">
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="category.html">图书分类</a>
+                    <ul>
+                        <li><a href="category.html">编程语言</a></li>
+                        <li><a href="category.html">大数据</a></li>
+                        <li><a href="category.html">人工智能</a></li>
+                        <li><a href="category.html">网页制作</a></li>
+                        <li><a href="category.html">图形图像</a></li>
+                    </ul>
+                </li>
+                <li><a href="ebook.html">电子书</a></li>
+                <li><a href="contact.html">客户服务</a></li>
+                <li><a href="about.html">关于我们</a></li>
+            </ul>
+        </nav>
+    </div>
+    <main class="center">
+        <div class="crumb-nav">
+            <a href="index.html">首页</a> &gt; <a href="contact.html">客户服务</a>
+        </div>
+        <div id="main-content">
+            <div id="main-content-left">
+                <section class="contacts">
+                    <p>叮叮书店成立于2020年6月，是由教育部主管，清华大学主办的综合书店。为更好提供客户服务，烦请填写下面的信息，并告知需要提供服务的具体内容。</p>
+                </section>
+                <form class="contact-form" action="#" method="post">
+                    <div class="form-subtitle">需要填写以下内容</div>
+                    <div class="form-row">
+                        <label>姓名：</label>
+                        <input type="text" placeholder="输入2-4个汉字">
+                    </div>
+                    <div class="form-row">
+                        <label>性别：</label>
+                        <input type="radio" name="gender" id="male"><label for="male">男</label>
+                        <input type="radio" name="gender" id="female"><label for="female">女</label>
+                    </div>
+                    <div class="form-row">
+                        <label>年龄范围：</label>
+                        <select>
+                            <option>18-28岁</option>
+                            <option>29-40岁</option>
+                            <option>41岁以上</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <label>爱好：</label>
+                        <input type="checkbox" id="net"><label for="net">网络</label>
+                        <input type="checkbox" id="db"><label for="db">数据库</label>
+                        <input type="checkbox" id="code"><label for="code">编程</label>
+                    </div>
+                    <div class="form-row">
+                        <label>电子邮箱：</label>
+                        <input type="email" placeholder="填写正确的电子邮件格式！">
+                    </div>
+                    <div class="form-row">
+                        <label>固定电话：</label>
+                        <input type="tel" placeholder="固定电话格式：区号-号码！">
+                    </div>
+                    <div class="form-row">
+                        <label>公司：</label>
+                        <input type="text" placeholder="填写正确的公司名称！">
+                    </div>
+                    <div class="form-row">
+                        <label>内容：</label><br>
+                        <textarea rows="6" cols="46"></textarea>
+                    </div>
+                    <div class="form-row">
+                        <button type="reset">取消</button>
+                        <button type="submit" class="send">发送</button>
+                    </div>
+                    <div id="message">提交成功，我们将尽快与您联系！</div>
+                </form>
+            </div>
+            <aside>
+                <section>
+                    <div class="title"><h3>畅销图书</h3></div>
+                    <ol>
+                        <li><a href="#">深度学习 [deep learning]</a></li>
+                        <li><a href="#">Hadoop权威指南：大数据</a></li>
+                        <li><a href="#">和秋叶一起学PPT 第3版</a></li>
+                        <li><a href="#">深度学习优化与识别</a></li>
+                        <li><a href="#">区块链原理、设计与应用</a></li>
+                    </ol>
+                </section>
+                <section>
+                    <div class="title"><h3>合作伙伴</h3></div>
+                    <ul>
+                        <li>中国电子商务研究中心</li>
+                        <li>清华大学出版社</li>
+                        <li>中国人民大学出版社</li>
+                        <li>中国社会科学出版社</li>
+                        <li>机械工业出版社</li>
+                    </ul>
+                </section>
+            </aside>
+        </div>
+    </main>
+    <div class="full-width">
+        <footer class="center">
+            <div class="col">
+                <h4>购物指南</h4>
+                <ul>
+                    <li><a href="#">购物流程</a></li>
+                    <li><a href="#">会员介绍</a></li>
+                    <li><a href="contact.html">联系客服</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h4>配送方式</h4>
+                <ul>
+                    <li><a href="#">上门自提</a></li>
+                    <li><a href="#">限时达</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h4>支付方式</h4>
+                <ul>
+                    <li><a href="#">货到付款</a></li>
+                    <li><a href="#">在线支付</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h4>售后服务</h4>
+                <ul>
+                    <li><a href="#">售后政策</a></li>
+                    <li><a href="#">价格保护</a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+    <div id="copyright" class="center">
+        <div>Copyright&copy;2020-2028 <a href="index.html">叮叮书店</a> 版权所有 | 京ICP证000001</div>
+        <address>通信地址：清华大学学研大厦A座 &nbsp;&nbsp;&nbsp;电话：(010)00000000 &nbsp;&nbsp;网管信箱：netadmin@tup.tsinghua.edu.cn</address>
+    </div>
+</body>
+</html>

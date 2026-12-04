@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>购物车 - 叮叮书店</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+    <meta name="keywords" content="网上书店，计算机，前端技术">
+    <meta name="description" content="叮叮书店是销售信息技术及相关图书的垂直网站">
+    <meta name="robots" content="index,follow">
+</head>
+<body>
+    <div id="sticky">
+        <div class="full-width" id="top">
+            <header id="page-top" class="center">
+                <div id="logo">
+                    <a href="index.html"><img src="images/logo.png" alt="叮叮书店"></a>
+                </div>
+                <div id="search">
+                    <form action="index.html" method="get">
+                        <input type="search" placeholder="站内搜索"><input type="submit" value="搜索">
+                    </form>
+                </div>
+                <div id="cart">
+                    <ul>
+                        <li id="cart-position">
+                            <a href="cart.html" class="cart-head"><i class="fa fa-shopping-cart icon-cart" aria-hidden="true"></i><sup>2</sup></a>
+                            <ul id="dropdown-cart">
+                                <li>
+                                    <div class="cart-thumb">
+                                        <a href="details.html"><img src="images/recommend3.jpg" alt=""></a>
+                                    </div>
+                                    <div class="cart-tittle">
+                                        <a href="details.html">Spring Boot开发实战</a>
+                                        <br><span>29.90 × 1</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="cart-thumb">
+                                        <a href="details.html"><img src="images/new2.jpg" alt=""></a>
+                                    </div>
+                                    <div class="cart-tittle">
+                                        <a href="details.html">Kubernetes权威指南</a>
+                                        <br><span>84.60 × 1</span>
+                                    </div>
+                                </li>
+                                <li id="btn-cart">
+                                    <a href="cart.html">去购物车</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </header>
+        </div>
+        <nav class="center">
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="category.html">图书分类</a>
+                    <ul>
+                        <li><a href="category.html">编程语言</a></li>
+                        <li><a href="category.html">大数据</a></li>
+                        <li><a href="category.html">人工智能</a></li>
+                        <li><a href="category.html">网页制作</a></li>
+                        <li><a href="category.html">图形图像</a></li>
+                    </ul>
+                </li>
+                <li><a href="ebook.html">电子书</a></li>
+                <li><a href="contact.html">客户服务</a></li>
+                <li><a href="about.html">关于我们</a></li>
+            </ul>
+        </nav>
+    </div>
+    <main class="center">
+        
+        <div class="crumb-nav">
+            <a href="index.html">首页</a> &gt; <a href="cart.html">我的购物车</a>
+        </div>
+        <section class="cart-table">
+            <h3>我的购物车</h3>
+            <table>
+                <tbody>
+                    <tr>
+                        <th>选购</th>
+                        <th>图书封面</th>
+                        <th>图书名称</th>
+                        <th>单价</th>
+                        <th>数量</th>
+                        <th>小计</th>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" checked></td>
+                        <td><img src="images/recommend3.jpg" alt=""></td>
+                        <td><h4>Spring Boot开发实战</h4></td>
+                        <td>￥29.90</td>
+                        <td>1</td>
+                        <td>￥29.90</td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" checked></td>
+                        <td><img src="images/new2.jpg" alt=""></td>
+                        <td><h4>Kubernetes权威指南</h4></td>
+                        <td>￥84.60</td>
+                        <td>1</td>
+                        <td>￥84.60</td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" checked></td>
+                        <td><img src="images/recommend1.jpg" alt=""></td>
+                        <td><h4>Web前端设计从入门到实战</h4></td>
+                        <td>￥69.60</td>
+                        <td>1</td>
+                        <td>￥69.60</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6">合计：￥184.10　　<a href="contact.html">去结算</a>　　<a href="index.html">继续购物</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+    <div class="full-width">
+        <footer class="center">
+            <div class="col">
+                <h4>购物指南</h4>
+                <ul>
+                    <li><a href="#">购物流程</a></li>
+                    <li><a href="#">会员介绍</a></li>
+                    <li><a href="contact.html">联系客服</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h4>配送方式</h4>
+                <ul>
+                    <li><a href="#">上门自提</a></li>
+                    <li><a href="#">限时达</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h4>支付方式</h4>
+                <ul>
+                    <li><a href="#">货到付款</a></li>
+                    <li><a href="#">在线支付</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h4>售后服务</h4>
+                <ul>
+                    <li><a href="#">售后政策</a></li>
+                    <li><a href="#">价格保护</a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+    <div id="copyright" class="center">
+        <div>Copyright&copy;2020-2028 <a href="index.html">叮叮书店</a> 版权所有 | 京ICP证000001</div>
+        <address>通信地址：清华大学学研大厦A座 &nbsp;&nbsp;&nbsp;电话：(010)00000000 &nbsp;&nbsp;网管信箱：netadmin@tup.tsinghua.edu.cn</address>
+    </div>
+</body>
+</html>
+

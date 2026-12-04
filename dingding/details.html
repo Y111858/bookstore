@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>详细内容 - 叮叮书店</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+    <meta name="keywords" content="网上书店，计算机，前端技术">
+    <meta name="description" content="叮叮书店是销售信息技术及相关图书的垂直网站">
+    <meta name="robots" content="index,follow">
+    <style>
+        @media screen and (max-width: 360px) {
+            /* 内容顶部不显示 */
+            #main-content-top {
+                display: none;
+            }
+        }
+        .title-bar {
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-end;
+        }
+        .information {
+            display: flex;
+            flex-flow: row wrap;
+            margin: 12px;
+        }
+        .information-cover {
+            flex: 1;
+            margin-right: 12px;
+        }
+        .information-title {
+            flex: 2;
+        }
+        .information-content p {
+            border: hsl(85, 55%, 40%) 1px solid;
+            border-radius: 6px;
+            margin: 12px 0px;
+            padding: 12px;
+        }
+        .information-title h3 {
+            text-align: center;
+            margin: 12px;
+        }
+        .information-title li {
+            margin: 12px;
+        }
+        .information-context div {
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: space-between;
+        }
+        .read {
+            background-color: hsl(85, 55%, 50%);
+            display: block;
+            text-align: center;
+            border-radius: 10px;
+            padding: 6px 36px;
+        }
+        .read:hover {
+            color: hsl(0, 100%, 100%);
+        }
+        @media screen and (max-width: 720px) {
+            .information {
+                flex-flow: column wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="sticky">
+        <!-- 这里粘贴你自己原页面的头部导航，和其他页面保持一致 -->
+    </div>
+    <div id="main-content-top">
+        <div class="title-bar">
+            <div class="bdsharebuttonbox">
+                <a href="#" class="bds_more" data-cmd="more"></a>
+                <a href="#" class="bds_qzone" data-cmd="qzone"></a>
+                <a href="#" class="bds_tsina" data-cmd="tsina"></a>
+                <a href="#" class="bds_tqq" data-cmd="tqq"></a>
+                <a href="#" class="bds_renren" data-cmd="renren"></a>
+                <a href="#" class="bds_weixin" data-cmd="weixin"></a>
+            </div>
+            <script>
+                window._bd_share_config = {
+                    "common": {
+                        "bdSnsKey": {},
+                        "bdText": "",
+                        "bdMini": "2",
+                        "bdMiniList": false,
+                        "bdPic": "",
+                        "bdStyle": "0",
+                        "bdSize": "16"
+                    },
+                    "share": {
+                        "imageView": {
+                            "viewList": ["qzone", "tsina", "tqq", "renren", "weixin"],
+                            "viewText": "分享到：",
+                            "viewSize": "16"
+                        },
+                        "selectShare": {
+                            "bdContainerClass": null,
+                            "bdSelectMiniList": ["qzone", "tsina", "tqq", "renren", "weixin"]
+                        }
+                    }
+                };
+                with (document) 0[(getElementsByTagName('head')[0] || body).appendChild(createElement('script')).src =
+                    'http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion=' + ~(-new Date() / 36e5)];
+            </script>
+        </div>
+    </div>
+    <article>
+        <section class="information">
+            <div class="information-cover">
+                <img src="images/cover.jpg" alt="">
+            </div>
+            <div class="information-title">
+                <h3>Web 前端设计从入门到实战——HTML5、CSS3、JavaScript 项目案例开发</h3>
+                <ul>
+                    <li>可订价：¥69.60</li>
+                    <li>定价：<del>¥79.50</del></li>
+                    <li>库存：<strong>暂时缺货</strong></li>
+                    <li>作者：张树明</li>
+                    <li>出版社：清华大学出版社</li>
+                    <li>出版时间：2019-4-1</li>
+                    <li>页数：474，字数：748000</li>
+                    <li>纸张：胶版纸</li>
+                    <li>ISBN：9787302516286</li>
+                    <li>包装：平装</li>
+                </ul>
+                <div>
+                    <a href="read.html" class="read">试读</a>
+                </div>
+            </div>
+        </section>
+        <section class="information-content">
+            <h4>编辑推荐</h4>
+            <p>零基础入门，注重实战；全书以一个完整的真实案例“叮叮书店”贯穿讲解知识点。视频教学，全程语音讲解；600分钟高品质配套教学视频。丰富的教学资源：教学课件，源码，答案和教学大纲。</p>
+            <h4>内容简介</h4>
+            <p>本书基于 Web 标准和响应式 Web 设计思想深入浅出地介绍了 Web 前端设计技术的基础知识，对 Web 体系结构、HTML5、CSS3、JavaScript 和网站制作流程进行了详细的讲解，内容翔实，结构合理，语言精练，表达简明，实用性强，易于自学。全书共分 23 章。第 1 章介绍了 Web 技术的基本概念。第 2～7 章重点介绍了 Web 标准的结构标签标准 HTML5 的常用标签及语义、Web 标准的结构和常用浏览器；第 8～13 章重点介绍 CSS3 的常用属性及应用；第 14 章介绍了网站制作流程与发布过程；第 15～22 章介绍了 Web 标准的行为标准 ECMAScript 262 的 JavaScript 基础和 JavaScript 脚本语言；第 23 章介绍了 JavaScript 库 jQuery 的入门知识。扫描每章提供的二维码可观看知识点的视频讲解及下载程序源码。</p>
+        </section>
+        <section class="information-context">
+            <h4>相关阅读</h4>
+            <div>
+                <div>上一篇：<a href="#">《JavaScript 权威指南》</a></div>
+                <div>下一篇：<a href="#">《HTML5 + CSS3 从入门到精通》</a></div>
+            </div>
+        </section>
+    </article>
+</body>
+</html>
